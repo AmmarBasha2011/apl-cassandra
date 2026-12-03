@@ -24,7 +24,7 @@ pip install cassandra-driver
 
 ## الكلمات اللي بتضيفها
 
-**1577 عنصراً عربياً** (الدوال: 1430، الثوابت: 147).
+**1576 عنصراً عربياً** (الدوال: 1430، الثوابت: 146).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -1503,7 +1503,6 @@ pip install cassandra-driver
 | `كاساندرا_داتاستاكس_جراف_جرافسون_جراف_SON_2_سيرياليزير_TYPE_KEY` | `cassandra.datastax.graph.graphson.GraphSON2Serializer.TYPE_KEY` | ثابت |
 | `كاساندرا_داتاستاكس_جراف_جرافسون_جراف_SON_2_سيرياليزير_VALUE_KEY` | `cassandra.datastax.graph.graphson.GraphSON2Serializer.VALUE_KEY` | ثابت |
 | `كاساندرا_داتاستاكس_جراف_جرافسون_لوكال_تاريخ_نوع_IO_فورمات` | `cassandra.datastax.graph.graphson.LocalDateTypeIO.FORMAT` | ثابت |
-| `كاساندرا_داتاستاكس_جراف_فلوينت_HAVE_جريملين` | `cassandra.datastax.graph.fluent.HAVE_GREMLIN` | ثابت |
 | `كاساندرا_داتاستاكس_جراف_كويري_جراف_بروتوكول_جرافسون_1_0` | `cassandra.datastax.graph.query.GraphProtocol.GRAPHSON_1_0` | ثابت |
 | `كاساندرا_داتاستاكس_جراف_كويري_جراف_بروتوكول_جرافسون_2_0` | `cassandra.datastax.graph.query.GraphProtocol.GRAPHSON_2_0` | ثابت |
 | `كاساندرا_داتاستاكس_جراف_كويري_جراف_بروتوكول_جرافسون_3_0` | `cassandra.datastax.graph.query.GraphProtocol.GRAPHSON_3_0` | ثابت |
