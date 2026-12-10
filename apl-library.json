@@ -15,5 +15,5 @@
   "cassandra"
  ],
  "homepage": "https://github.com/AmmarBasha2011/apl-cassandra",
- "package": "Cassandra"
+ "package": "cassandra-driver"
 }
